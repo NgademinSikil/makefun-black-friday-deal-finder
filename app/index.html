@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DealScout — Real Black Friday Deals, Checked Today</title>
+  <meta name="description" content="DealScout lists 33 real Black Friday 2026 deals from Amazon, Best Buy, Walmart and Target, each with its store link, sale price, usual price, discount and check time — plus an honest verdict on whether it is really a deal.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <span class="brand-name">Deal<span class="scout">Scout</span></span>
+        <span class="brand-year">Black Friday 2026</span>
+      </div>
+      <h1>Real Black Friday deals, checked today — not inflated ones.</h1>
+      <p class="sub">Every deal below was read at its store or in a deals source naming the store, with the sale price, the usual price and the time it was checked. Each one carries an honest verdict: a new low, a strong deal, or a routine sale.</p>
+      <div class="hero-meta">
+        <span class="pill"><b>33</b> deals checked</span>
+        <span class="pill"><b>4</b> stores</span>
+        <span class="pill">Checked <b>28 Nov 2026, 00:30 WITA</b></span>
+        <span class="pill">Prices in <b>USD</b></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="search">
+        <input id="search" type="search" placeholder="Search deals — try “airpods”, “oled”, “lego”…" aria-label="Search deals">
+      </div>
+      <label for="filter-category">Category</label>
+      <select id="filter-category" aria-label="Filter by category">
+        <option value="all">All categories</option>
+        <option>Tech</option>
+        <option>TVs</option>
+        <option>Smart Home</option>
+        <option>Kitchen &amp; Home</option>
+        <option>Toys &amp; Games</option>
+      </select>
+      <label for="filter-store">Store</label>
+      <select id="filter-store" aria-label="Filter by store">
+        <option value="all">All stores</option>
+        <option>Amazon</option>
+        <option>Best Buy</option>
+        <option>Walmart</option>
+        <option>Target</option>
+      </select>
+      <label for="filter-discount">Discount</label>
+      <select id="filter-discount" aria-label="Filter by minimum discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <label for="sort">Sort</label>
+      <select id="sort" aria-label="Sort deals">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="price-low">Lowest price</option>
+        <option value="saving">Biggest saving</option>
+      </select>
+    </div>
+  </div>
+
+  <section class="stats" aria-label="Deal summary">
+    <div class="stat"><div class="num">33</div><div class="cap">Deals checked</div></div>
+    <div class="stat"><div class="num">8</div><div class="cap">New lows</div></div>
+    <div class="stat"><div class="num">64<span class="unit">% off</span></div><div class="cap">Biggest discount</div></div>
+    <div class="stat"><div class="num">$5,726</div><div class="cap">Total savings</div></div>
+  </section>
+
+  <p class="results-line" id="results-line">Showing all 33 deals — checked 28 Nov 2026, 00:30 WITA.</p>
+
+  <main class="grid" id="deal-grid">
+    <noscript><p style="grid-column: 1 / -1;">This deal finder needs JavaScript to list its deals. The deals are in the site's own data file, and each one links to its store.</p></noscript>
+  </main>
+
+  <div class="empty" id="empty-state" hidden>
+    <h2>No deals match that search.</h2>
+    <p>Try a different word, or clear a filter above.</p>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <h2>How these deals were checked</h2>
+      <p>Each price was read at its store or in a deals source naming the store on 28 Nov 2026, around 00:30 WITA, and every store link goes straight to that product at that store. Prices move during Black Friday week, so the price on the store page is the one that counts — check it before you buy.</p>
+      <p><b>What the verdict means.</b> New low: the lowest price seen for that product. Strong deal: a real cut worth acting on, with the evidence in the note under the price. Routine sale: a small cut — fine if you already wanted it, not a reason to rush.</p>
+      <p>DealScout is an independent list made for shoppers. It is not affiliated with Amazon, Best Buy, Walmart or Target, and it uses no store's branding, text or images. Store links are plain links to the stores; nothing on this page loads from another site.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
